@@ -1,0 +1,79 @@
+### Test 1: Multiply
+POST http://localhost:3000/api/calculate
+Content-Type: application/json
+
+{
+  "num1": 15,
+  "num2": 5,
+  "operation": "multiply"
+}
+
+### Test 2: Divide
+POST http://localhost:3000/api/calculate
+Content-Type: application/json
+
+{
+  "num1": 20,
+  "num2": 4,
+  "operation": "divide"
+}
+
+### Test 3: Divide by Zero
+POST http://localhost:3000/api/calculate
+Content-Type: application/json
+
+{
+  "num1": 10,
+  "num2": 0,
+  "operation": "divide"
+}
+
+### Test 4: Add
+POST http://localhost:3000/api/calculate
+Content-Type: application/json
+
+{
+  "num1": 7,
+  "num2": 8,
+  "operation": "add"
+}
+
+### Test 5: Subtract
+POST http://localhost:3000/api/calculate
+Content-Type: application/json
+
+{
+  "num1": 100,
+  "num2": 42,
+  "operation": "subtract"
+}
+
+### Test 6: Modulo (extension)
+POST http://localhost:3000/api/calculate
+Content-Type: application/json
+
+{
+  "num1": 17,
+  "num2": 5,
+  "operation": "modulo"
+}
+
+### Test 7: Power (extension)
+POST http://localhost:3000/api/calculate
+Content-Type: application/json
+
+{
+  "num1": 2,
+  "num2": 10,
+  "operation": "power"
+}
+
+### Test 8: Square Root (extension)
+POST http://localhost:3000/api/calculate
+Content-Type: application/json
+
+{
+  "num1": 144,
+  "num2": 0,
+  "operation": "square_root"
+}
